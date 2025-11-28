@@ -52,9 +52,9 @@ async function createPremiumPhDTemplate(parentPageId) {
           callout: {
             rich_text: [{
               text: {
-                content: '🚀 欢迎来到我的博士生涯控制中心 | Welcome to My PhD Command Center',
-                annotations: { bold: true }
-              }
+                content: '🚀 欢迎来到我的博士生涯控制中心 | Welcome to My PhD Command Center'
+              },
+              annotations: { bold: true }
             }],
             icon: { emoji: '🎯' },
             color: 'purple_background'
@@ -124,7 +124,8 @@ async function createPremiumPhDTemplate(parentPageId) {
                 type: 'bulleted_list_item',
                 bulleted_list_item: {
                   rich_text: [{
-                    text: { content: '📄 论文发表目标：', annotations: { bold: true } }
+                    text: { content: '📄 论文发表目标：' },
+                    annotations: { bold: true }
                   }, {
                     text: { content: ' 顶会 3-5 篇 | 期刊 1-2 篇' }
                   }]
@@ -135,7 +136,8 @@ async function createPremiumPhDTemplate(parentPageId) {
                 type: 'bulleted_list_item',
                 bulleted_list_item: {
                   rich_text: [{
-                    text: { content: '🏆 获奖目标：', annotations: { bold: true } }
+                    text: { content: '🏆 获奖目标：' },
+                    annotations: { bold: true }
                   }, {
                     text: { content: ' 最佳论文奖、优秀学生奖' }
                   }]
@@ -146,7 +148,8 @@ async function createPremiumPhDTemplate(parentPageId) {
                 type: 'bulleted_list_item',
                 bulleted_list_item: {
                   rich_text: [{
-                    text: { content: '🌍 学术会议：', annotations: { bold: true } }
+                    text: { content: '🌍 学术会议：' },
+                    annotations: { bold: true }
                   }, {
                     text: { content: ' 参加 8-10 场国际会议' }
                   }]
@@ -157,7 +160,8 @@ async function createPremiumPhDTemplate(parentPageId) {
                 type: 'bulleted_list_item',
                 bulleted_list_item: {
                   rich_text: [{
-                    text: { content: '🤝 学术网络：', annotations: { bold: true } }
+                    text: { content: '🤝 学术网络：' },
+                    annotations: { bold: true }
                   }, {
                     text: { content: ' 建立 50+ 学术联系' }
                   }]
@@ -168,7 +172,8 @@ async function createPremiumPhDTemplate(parentPageId) {
                 type: 'bulleted_list_item',
                 bulleted_list_item: {
                   rich_text: [{
-                    text: { content: '💪 技能树：', annotations: { bold: true } }
+                    text: { content: '💪 技能树：' },
+                    annotations: { bold: true }
                   }, {
                     text: { content: ' Machine Learning, Deep Learning, Research Writing, Public Speaking' }
                   }]
