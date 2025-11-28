@@ -654,12 +654,118 @@ async function createPhDLifeTemplate(parentPageId) {
         },
         {
           object: 'block',
-          type: 'column_list',
-          column_list: {}
+          type: 'heading_2',
+          heading_2: {
+            rich_text: [{ text: { content: '📖 学术数据库' } }]
+          }
+        },
+        {
+          object: 'block',
+          type: 'bulleted_list_item',
+          bulleted_list_item: {
+            rich_text: [{
+              text: { content: 'Google Scholar' },
+              annotations: { bold: true }
+            }]
+          }
+        },
+        {
+          object: 'block',
+          type: 'bulleted_list_item',
+          bulleted_list_item: {
+            rich_text: [{
+              text: { content: 'arXiv.org - 预印本论文库' }
+            }]
+          }
+        },
+        {
+          object: 'block',
+          type: 'bulleted_list_item',
+          bulleted_list_item: {
+            rich_text: [{
+              text: { content: 'IEEE Xplore' }
+            }]
+          }
+        },
+        {
+          object: 'block',
+          type: 'heading_2',
+          heading_2: {
+            rich_text: [{ text: { content: '💻 编程资源' } }]
+          }
+        },
+        {
+          object: 'block',
+          type: 'bulleted_list_item',
+          bulleted_list_item: {
+            rich_text: [{
+              text: { content: 'GitHub - 代码托管' }
+            }]
+          }
+        },
+        {
+          object: 'block',
+          type: 'bulleted_list_item',
+          bulleted_list_item: {
+            rich_text: [{
+              text: { content: 'Stack Overflow - 编程问答' }
+            }]
+          }
+        },
+        {
+          object: 'block',
+          type: 'heading_2',
+          heading_2: {
+            rich_text: [{ text: { content: '🎓 在线课程' } }]
+          }
+        },
+        {
+          object: 'block',
+          type: 'bulleted_list_item',
+          bulleted_list_item: {
+            rich_text: [{
+              text: { content: 'Coursera' }
+            }]
+          }
+        },
+        {
+          object: 'block',
+          type: 'bulleted_list_item',
+          bulleted_list_item: {
+            rich_text: [{
+              text: { content: 'edX' }
+            }]
+          }
+        },
+        {
+          object: 'block',
+          type: 'heading_2',
+          heading_2: {
+            rich_text: [{ text: { content: '🛠️ 实用工具' } }]
+          }
+        },
+        {
+          object: 'block',
+          type: 'bulleted_list_item',
+          bulleted_list_item: {
+            rich_text: [{
+              text: { content: 'Overleaf - LaTeX在线编辑器' }
+            }]
+          }
+        },
+        {
+          object: 'block',
+          type: 'bulleted_list_item',
+          bulleted_list_item: {
+            rich_text: [{
+              text: { content: 'Zotero - 文献管理' }
+            }]
+          }
         }
       ]
     });
     console.log('✅ 资源中心页面创建成功');
+    await delay(350);
 
     // ========== 14. 向主页面添加导航和链接 ==========
     console.log('\n🔗 正在添加导航链接到主页面...');
@@ -681,8 +787,12 @@ async function createPhDLifeTemplate(parentPageId) {
         },
         {
           object: 'block',
-          type: 'column_list',
-          column_list: {}
+          type: 'paragraph',
+          paragraph: {
+            rich_text: [{
+              text: { content: '以下是你博士生涯的所有核心管理系统，点击数据库图标可以快速访问 ⬆️' }
+            }]
+          }
         },
         {
           object: 'block',
