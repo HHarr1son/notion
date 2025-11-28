@@ -1,0 +1,23 @@
+{
+  "name": "notion",
+  "version": "1.0.0",
+  "description": "Notion API 集成测试项目",
+  "main": "test.js",
+  "scripts": {
+    "test": "node test.js",
+    "create:page": "node create-page.js page",
+    "create:database": "node create-page.js database",
+    "create:entry": "node create-page.js entry"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:47350/git/HHarr1son/notion"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@notionhq/client": "^5.4.0",
+    "dotenv": "^17.2.3"
+  }
+}
